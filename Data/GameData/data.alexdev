@@ -1,0 +1,119 @@
+{
+    "currency": 0,
+    "skillTree": {
+        "keys": [
+            "穿刺剑 ",
+            "弹跳剑",
+            "水晶幻影",
+            "突进",
+            "守御回生",
+            "多重幻影",
+            "僵直",
+            "蓄力一击",
+            "定向爆破",
+            "闪避",
+            "幻身突进",
+            "守御",
+            "守御分影",
+            "爆炸",
+            "投剑",
+            "黑洞",
+            "幻影闪现",
+            "狂袭幻影 ",
+            "链锯剑",
+            "闪避幻影",
+            "多重爆破",
+            "落影幻身",
+            "易伤",
+            "水晶",
+            "时空残影",
+            "天外流星"
+        ],
+        "values": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+        ]
+    },
+    "inventory": {
+        "keys": [
+            "ec3afbeb7ba552d4d9b6a06a24932fdb",
+            "64263b843ed0baa4aa5afef6b28746ec",
+            "4a2e11d2851cad142b0de7b4f40cc519",
+            "ca73fb814c8b82c4584eafac6470ff12",
+            "dda2c48f3b835ea4087cbf7c560d8fe1",
+            "83c294b75b817fc44961b92d2fc89218",
+            "d12dbfbf3da871446a031086527ab5ce",
+            "0732797275b621b4a914608ddc89be61"
+        ],
+        "values": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            10,
+            5
+        ]
+    },
+    "equipmentId": [
+        "6def51e1a6deff14da1c2ee1e8b13bec",
+        "bf22dbfe46fbc7c44b1cc00eb1fa97b4",
+        "c40c1938b9a97c94dbc3fbb119d91909",
+        "14c8911db0b88ee4b9e7d8d8e51e2a96"
+    ],
+    "checkpoints": {
+        "keys": [
+            "2359f03c-a83d-4680-80c9-c15b87760e15",
+            "cdbd95e3-028e-415d-b4ff-aa6fbfc70e2c",
+            "5217e2e4-c300-4d62-bfde-abb70f12bf87"
+        ],
+        "values": [
+            false,
+            true,
+            true
+        ]
+    },
+    "closestCheckpointId": "cdbd95e3-028e-415d-b4ff-aa6fbfc70e2c",
+    "statsAddPoints": {
+        "keys": [],
+        "values": []
+    },
+    "lostCurrencyX": 57.26822280883789,
+    "lostCurrencyY": -1.642739176750183,
+    "lostCurrencyAmount": 0,
+    "volumeSettings": {
+        "keys": [
+            "SFX",
+            "BGM"
+        ],
+        "values": [
+            1.0,
+            1.0
+        ]
+    }
+}

@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b557bccbbf2062439c1e8ee0d30b424, type: 3}
+  m_Name: Dracula's sword
+  m_EditorClassIdentifier: 
+  itemType: 1
+  itemName: "\u5FB7\u53E4\u62C9\u4E4B\u5251"
+  icon: {fileID: -1944902997, guid: a9ca9a41598dd2e44b125928045c518f, type: 3}
+  itemId: 4a2e11d2851cad142b0de7b4f40cc519
+  dropChance: 10.8
+  equipmentType: 0
+  itemCooldown: 0
+  itemEffects:
+  - {fileID: 11400000, guid: 87bfa8ab197676a458ab3fe71f9b299e, type: 2}
+  strength: 0
+  agility: 0
+  intelligence: 0
+  vitality: 0
+  damage: 15
+  critChance: 15
+  critPower: 0
+  health: 0
+  armor: 0
+  evasion: 0
+  magicResistance: 25
+  fireDamage: 0
+  iceDamage: 0
+  lightingDamage: 0
+  craftingMaterials:
+  - data: {fileID: 11400000, guid: d12dbfbf3da871446a031086527ab5ce, type: 2}
+    stackSize: 4
+  - data: {fileID: 11400000, guid: fadb49b8f294e144fb7e7399fd9768a9, type: 2}
+    stackSize: 3
+  - data: {fileID: 11400000, guid: 0732797275b621b4a914608ddc89be61, type: 2}
+    stackSize: 3
